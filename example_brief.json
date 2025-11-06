@@ -1,0 +1,88 @@
+{
+  "languages": {
+    "English": {
+      "brand_name": "Nike",
+      "campaign_name": "World Soccer Cup 2025",
+      "target_audience": "Sports enthusiasts, ages 18-45",
+      "target_region": "North America",
+      "target_languages": [
+        "English",
+        "French",
+        "Spanish"
+      ],
+      "local_trends": "Soccer fever ahead of the World Cup; focus on national pride and community viewing events",
+      "consumer_preferences": "Value performance gear that is stylish yet breathable; appreciates motivational messaging",
+      "campaign_message": "Just Do It. Performance comes with a reward, a refreshing reward: Nike.",
+      "products": [
+        {
+          "name": "Nike Air Max Running Shoes",
+          "description": "Premium running shoes with advanced cushioning technology",
+          "category": "Footwear",
+          "local_trends": "Highlight the new cleat-inspired outsole for turf play",
+          "target_languages": [
+            "English",
+            "Spanish"
+          ]
+        },
+        {
+          "name": "Nike Dri-FIT Training Shirt",
+          "description": "Moisture-wicking performance training shirt",
+          "category": "Apparel",
+          "local_trends": "Emphasise breathable mesh panels for stadium watch parties",
+          "target_languages": [
+            "English",
+            "French"
+          ]
+        }
+      ],
+      "brand_guidelines": "Use bold, energetic colours. Maintain 'Just Do It' brand voice.",
+      "brand_keywords": [
+        "Just Do It",
+        "Nike",
+        "Performance"
+      ],
+      "prohibited_words": [
+        "discount",
+        "cheap",
+        "free"
+      ]
+    },
+    "Spanish": {
+      "brand_name": "Nike",
+      "campaign_name": "Copa Mundial 2025",
+      "target_audience": "Aficionados al deporte, edades 18-45",
+      "target_region": "Latinoamérica",
+      "campaign_message": "Solo hazlo. La recompensa del rendimiento llega con Nike.",
+      "local_trends": "Celebraciones comunitarias del fútbol, viewing parties en plazas y bares",
+      "consumer_preferences": "Buscan estilo vibrante y tecnología que ayude a jugar y apoyar al equipo",
+      "brand_guidelines": "Mantén un tono motivador y cercano; resalta colores de equipo locales cuando sea posible.",
+      "products": [
+        {
+          "name": "Nike Air Max Zapatillas de Running",
+          "description": "Amortiguación avanzada con soporte para cambios rápidos de ritmo",
+          "category": "Calzado"
+        },
+        {
+          "name": "Playera Nike Dri-FIT",
+          "description": "Tela ligera que mantiene el sudor alejado para apoyar durante todo el partido",
+          "category": "Indumentaria"
+        }
+      ]
+    },
+    "French": {
+      "brand_name": "Nike",
+      "campaign_name": "Coupe du Monde 2025",
+      "target_audience": "Supporters de football, 18-45 ans",
+      "campaign_message": "Just Do It. Avec Nike, la victoire se vit à chaque instant.",
+      "brand_guidelines": "Ton audacieux mais élégant; intégrer des références aux supporters locaux.",
+      "products": [
+        {
+          "name": "Nike Air Max Chaussures de Running"
+        },
+        {
+          "name": "Tee-shirt Nike Dri-FIT"
+        }
+      ]
+    }
+  }
+}

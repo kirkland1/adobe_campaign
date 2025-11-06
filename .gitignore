@@ -1,0 +1,83 @@
+# Byte-compiled / virtualenv
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# macOS
+.DS_Store
+
+# IDE / Editor settings
+.idea/
+.vscode/
+*.code-workspace
+
+# Logs
+*.log
+logs/
+
+# Local environment overrides
+.env
+.env.local
+.env.*.local
+
+# Generated output
+output/
+output/**/*
+
+# Assets cache or generated images
+generated_images/
+composited/
+
+# MySQL dump / data files
+*.sql
+*.sqlite3
+
+# Coverage / testing output
+.coverage
+coverage.xml
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+
+# Node/npm if accidentally introduced
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
